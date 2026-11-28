@@ -1,4 +1,4 @@
-# 🏔️ SafarSathi (SastaSafar)
+# 🏔️ SastaSafar
 ### *AI-Powered Budget Travel & Sustainable Tourism Companion for Pakistan*
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.8+-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
